@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B1 フランス語動詞活用ノック</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>B1 活用ノック</h1>
+            <div class="mode-toggle">
+                <label><input type="radio" name="answer-mode" value="choice" checked> 選択式</label>
+                <label><input type="radio" name="answer-mode" value="written"> 記述式</label>
+            </div>
+            <div class="progress-bar">
+                <span id="question-counter">1 / 400</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="question-header">
+                <span class="verb-target" id="display-verb">aller</span>
+                <span class="tense-target" id="display-tense">複合過去</span>
+            </div>
+
+            <div class="sentence-container">
+                <p id="display-sentence">Je <span class="blank">______</span> au cinéma le matin.</p>
+            </div>
+
+            <div class="action-buttons">
+                <button id="btn-audio" class="audio-btn">🔊 音声ヒント</button>
+            </div>
+
+            <div id="answer-area" class="answer-container"></div>
+
+            <div id="feedback-area" class="feedback-container hidden">
+                <h2 id="feedback-result">正解！🎉</h2>
+                <p id="feedback-explanation">解説テキストがここに入ります。</p>
+                <button id="btn-next" class="next-btn">次の問題へ ➔</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
